@@ -30,7 +30,10 @@ jobs:
       # step 4: run tests
       - name: Test with pytest
         run: |
+
           python -m pytest
+
+
 
   build-and-publish:
     needs: build-and-test
@@ -61,4 +64,8 @@ jobs:
           tags: ${{ secrets.DOCKER_USERNAME }}/flask-app:latest
 
       - name: Image digest
+<<<<<<< HEAD
         run: echo ${{ steps.build-push.outputs.digest }}
+=======
+        run: echo ${{ steps.build-push.outputs.digest }}
+>>>>>>> 397f8bb304968f99adab499f25bb153a0f281789
