@@ -64,8 +64,5 @@ jobs:
           tags: ${{ secrets.DOCKER_USERNAME }}/flask-app:latest
 
       - name: Image digest
-<<<<<<< HEAD
         run: echo ${{ steps.build-push.outputs.digest }}
-=======
-        run: echo ${{ steps.build-push.outputs.digest }}
->>>>>>> 397f8bb304968f99adab499f25bb153a0f281789
+
