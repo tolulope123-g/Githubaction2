@@ -1,7 +1,3 @@
-<<<<<<< HEAD
 Flask
 pytest
-=======
-Flask
-pytest
->>>>>>> 246782ae5441d261a6faa91357e0232a5fb63830
+
